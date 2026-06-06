@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    container_name: prf-ml-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models_saved:/app/models_saved
+      - ./docs:/app/docs
+    restart: unless-stopped
