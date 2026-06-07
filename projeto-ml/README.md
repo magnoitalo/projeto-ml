@@ -1,6 +1,7 @@
 # 🚦 Projeto ML – Classificação de Gravidade de Acidentes PRF
 
-> **Disciplina:** Inteligência Artificial · Prof. Ronierison Maciel  
+> **Disciplina:** Inteligência Artificial · Prof. Ronierison Maciel
+> **Equipe:** Italo Magno e Lisandro Vieira
 > **Bloco:** B – Classificação/Predição  
 > **Sistema-alvo:** PRF – Acidentes em Rodovias Federais  
 > **Fonte dos dados:** https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos  
